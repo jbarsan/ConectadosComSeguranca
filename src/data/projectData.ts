@@ -58,11 +58,11 @@ export const projectData = {
   institution: {
     name: "Instituto Federal do Piauí (IFPI) — Campus Teresina Central",
     course: "Curso de Tecnologia em Análise e Desenvolvimento de Sistemas (TADS)",
-    shortSeal: "IFPI — Campus Teresina Central | TADS",
+    shortSeal: "IFPI — Campus Teresina Central",
     projectTitle: "Conectados com Segurança",
     projectSubtitle:
       "Uso consciente e seguro da tecnologia por crianças e adolescentes",
-    extensionLabel: "Projeto de Extensão Universitária",
+    extensionLabel: "Projeto de Extensão Curricular",
   },
 
   // Metadados para SEO e compartilhamento em aplicativos como o WhatsApp (OpenGraph)
@@ -176,7 +176,7 @@ export const projectData = {
     description:
       "Abaixo estão exemplos de como apresentamos as respostas dos questionários de forma visual e direta. Os valores podem ser atualizados a qualquer momento conforme novas respostas chegam.",
     disclaimer:
-      "Dados ilustrativos iniciais de demonstração. Atualize os percentuais em src/data/projectData.ts com os resultados consolidados do Google Forms.",
+      "Dados analisados nos primeiros formulários disponibilizados ao público.",
     items: [
       {
         id: "tempo-tela",
@@ -187,17 +187,17 @@ export const projectData = {
         bars: [
           {
             label: "Até 1 hora por dia",
-            percentage: 18,
+            percentage: 17.1,
             colorClass: "bg-emerald-500",
           },
           {
             label: "Entre 1 e 2 horas por dia",
-            percentage: 34,
+            percentage: 45.7,
             colorClass: "bg-sky-500",
           },
           {
             label: "Mais de 2 horas por dia",
-            percentage: 48,
+            percentage: 17.1,
             colorClass: "bg-amber-500",
           },
         ],
@@ -211,12 +211,12 @@ export const projectData = {
         bars: [
           {
             label: "Como configurar controle parental no celular",
-            percentage: 76,
+            percentage: 68.6,
             colorClass: "bg-sky-600",
           },
           {
-            label: "Como conversar sobre riscos sem assustar",
-            percentage: 68,
+            label: "Como estabelecer e manter os 'combinados' estabelecidos sobre o uso de telas",
+            percentage: 25.7,
             colorClass: "bg-emerald-500",
           },
           {
@@ -232,9 +232,9 @@ export const projectData = {
   // Seção da Cartilha Digital (PDF no Google Drive) e compartilhamento via WhatsApp
   booklet: {
     sectionLabel: "Material Gratuito",
-    title: "Cartilha Digital: Conectados com Segurança",
+    title: "Nuvem Digital: Conectados com Segurança",
     description:
-      "Preparamos um guia ilustrado, leve e direto ao ponto para você ler no celular, salvar ou enviar no grupo da família e da escola.",
+      "Preparamos um drive digital com guia ilustrado, leve e direto ao ponto para você ler no celular, salvar ou enviar no grupo da família e da escola.",
     highlights: [
       "Leitura rápida em formato PDF (abre direto no celular)",
       "Dicas práticas de diálogo, privacidade e tempo de tela",
@@ -242,10 +242,10 @@ export const projectData = {
     ],
     // Substitua pelo link real de compartilhamento da Cartilha no Google Drive
     driveUrl: "https://drive.google.com/drive/folders/1VJjkpZKew4GF-Qj90VGmwsy-FEO_EhJc?usp=sharing",
-    downloadButtonLabel: "Abrir Cartilha em PDF",
+    downloadButtonLabel: "Abrir Nuvem Digital",
     whatsappButtonLabel: "Compartilhar no WhatsApp",
     whatsappShareMessage:
-      "Olá! Conheça a Cartilha Digital gratuita 'Conectados com Segurança', um projeto do IFPI (Campus Teresina Central) com dicas simples para cuidar do uso de internet por crianças e adolescentes:",
+      "Olá! Conheça a Nuvem Digital gratuita 'Conectados com Segurança', um projeto do IFPI (Campus Teresina Central) com dicas simples para cuidar do uso de internet por crianças e adolescentes:",
   },
 
   // Seção de Integração com os Google Forms (únicos canais de participação externa)

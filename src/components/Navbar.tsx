@@ -43,14 +43,7 @@ export function Navbar() {
             </a>
           ))}
 
-          {/* Botão de acesso rápido à Cartilha Digital */}
-          <a
-            href="#cartilha"
-            className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-sky-600 px-5 py-2.5 text-base font-bold text-white shadow-sm transition-colors hover:bg-sky-700"
-          >
-            <BookOpen className="h-4 w-4" aria-hidden="true" />
-            <span>Ver Cartilha</span>
-          </a>
+
         </nav>
 
         {/* Botão de menu para dispositivos móveis */}
