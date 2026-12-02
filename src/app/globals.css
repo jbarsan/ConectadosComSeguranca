@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Configurações globais de acessibilidade, tipografia e rolagem suave */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Garante tamanho mínimo legível de 16px para o corpo do texto */
+    font-size: 16px;
+  }
+
+  body {
+    background-color: #fafafa;
+    color: #1e293b;
+    font-family: var(--font-nunito), system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Realce visível para navegação via teclado (WCAG AA) */
+  :focus-visible {
+    outline: 3px solid #0284c7;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
